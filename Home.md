@@ -1,4 +1,4 @@
-# Welcome to the RefLib wiki!
+# Welcome to the RefLib Network library wiki!
 
 PURPOSE:
 - This network library is designed for indi-game developer.

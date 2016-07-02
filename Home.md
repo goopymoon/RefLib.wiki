@@ -5,8 +5,8 @@ PURPOSE:
 
 OVERVIEW:
 - This library is simple but very close to the skeleton libraries used in the commercial game.
-- NetService handles network operation such as connect, listen, accept, send, receive, close and packet handling.
-- NetService manages two groups of threads. One is for network and the other is for receive function of game object which is define by application programmer.
+- NetService manages network connections and one of listener and connector.
+- NetService has two groups of threads. One is for network and the other is for receive function of game object which is define by application programmer.
 
 ![](https://github.com/goopymoon/RefLib/blob/master/Doc/RefLib.jpg)
 

@@ -13,4 +13,4 @@ To communicate with server you only have to define a class which inherits NetObj
 IocpClient and IocpServer example shows how to make echo server and client.
 
 LIMITATION:
-It's not fully tested, since this code is just developed and not used under commercial environment.
+It's not fully tested, since this code is still under developement and not used under commercial environment.

@@ -1,7 +1,7 @@
 # Welcome to the RefLib wiki!
 
 PURPOSE:
-This network library is designed for indi-game developer.
+- This network library is designed for indi-game developer.
 
 OVERVIEW:
 - This library is simple but very close to the skeleton libraries used in the commercial game.

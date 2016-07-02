@@ -11,7 +11,7 @@ OVERVIEW:
 ![](https://github.com/goopymoon/RefLib/blob/master/Doc/RefLib.jpg)
 
 USAGE:
-- To communicate with server you only have to define a class which inherits NetObj class and override OnConnected(), OnDisconnected(), OnRecvPacket() and call Send().
+- To communicate with server you only have to initialize NetService and define a class which inherits NetObj class and override OnConnected(), OnDisconnected(), OnRecvPacket() and call Send().
 - IocpClient and IocpServer example shows how to make echo server and client.
 
 LIMITATION:

@@ -1,5 +1,3 @@
-# Welcome to the RefLib Network library!
-
 PURPOSE:
 - This network library is designed for indie game developer.
 

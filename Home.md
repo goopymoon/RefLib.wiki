@@ -13,4 +13,4 @@ USAGE:
 - IocpClient and IocpServer example shows how to make echo server and client.
 
 LIMITATION:
-- It's not fully tested, since this code is still under development and not used under commercial environment.
+- It's not fully tested, since this code is not used under commercial environment.
